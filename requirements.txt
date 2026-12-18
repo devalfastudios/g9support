@@ -1,0 +1,5 @@
+aiogram>=3.13,<4
+python-dotenv>=1.0
+aiohttp>=3.9
+google-auth>=2.30
+requests>=2.31
